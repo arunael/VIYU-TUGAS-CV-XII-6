@@ -1,0 +1,443 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Viyu Arip - Curriculum Vitae</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Oswald:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #e9ece8;
+    font-family: 'DM Sans', sans-serif;
+    color: #26352e;
+    padding: 35px 15px;
+}
+
+.cv {
+    max-width: 850px;
+    margin: auto;
+    background: #fff;
+    display: grid;
+    grid-template-columns: 34% 66%;
+    min-height: 1050px;
+    box-shadow: 0 15px 45px rgba(0,0,0,0.12);
+}
+
+/* SIDEBAR */
+.sidebar {
+    background: #172c25;
+    color: #f5f5ed;
+    padding: 35px 27px;
+}
+
+.photo-frame {
+    width: 100%;
+    height: 280px;
+    border: 3px solid #b9a779;
+    padding: 6px;
+    margin-bottom: 35px;
+}
+
+.photo-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.photo-placeholder {
+    width: 100%;
+    height: 100%;
+    background: #294238;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #c9cdbf;
+    font-size: 12px;
+}
+
+.sidebar h3 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 19px;
+    letter-spacing: 2px;
+    color: #c8b786;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+
+.side-section {
+    margin-bottom: 32px;
+}
+
+.side-section p {
+    font-size: 13px;
+    line-height: 1.9;
+    color: #e0e5df;
+}
+
+.side-section ul {
+    list-style: none;
+}
+
+.side-section li {
+    font-size: 12.5px;
+    line-height: 1.8;
+    margin-bottom: 9px;
+    color: #e0e5df;
+}
+
+.side-section li::before {
+    content: "◆";
+    color: #c8b786;
+    font-size: 8px;
+    margin-right: 9px;
+}
+
+/* MAIN CONTENT */
+.main {
+    padding: 55px 42px;
+}
+
+.header {
+    border-bottom: 2px solid #b9a779;
+    padding-bottom: 28px;
+    margin-bottom: 35px;
+}
+
+.header .small-title {
+    font-size: 11px;
+    letter-spacing: 4px;
+    color: #9a895c;
+    font-weight: 700;
+    margin-bottom: 13px;
+}
+
+.header h1 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 43px;
+    line-height: 1.12;
+    text-transform: uppercase;
+    color: #172c25;
+    font-weight: 600;
+}
+
+.header h1 span {
+    display: block;
+    color: #a38d58;
+}
+
+.header .profession {
+    margin-top: 15px;
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: #64736a;
+    font-weight: 600;
+}
+
+.section {
+    margin-bottom: 34px;
+}
+
+.section h2 {
+    font-family: 'Oswald', sans-serif;
+    text-transform: uppercase;
+    font-size: 21px;
+    letter-spacing: 1.5px;
+    color: #172c25;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.section h2::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: #d8d5c9;
+}
+
+.section p {
+    font-size: 13px;
+    line-height: 1.9;
+    color: #58655d;
+    text-align: justify;
+}
+
+.experience {
+    border-left: 3px solid #b9a779;
+    padding-left: 18px;
+    margin-top: 18px;
+}
+
+.experience h4 {
+    font-size: 15px;
+    color: #263b30;
+    margin-bottom: 6px;
+}
+
+.experience .year {
+    font-size: 11px;
+    color: #a38d58;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+}
+
+.experience p {
+    font-size: 12.5px;
+}
+
+.skill {
+    margin-bottom: 18px;
+}
+
+.skill-name {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.skill-bar {
+    height: 5px;
+    background: #e6e9e3;
+}
+
+.skill-level {
+    height: 100%;
+    background: #a38d58;
+}
+
+.quote {
+    margin-top: 40px;
+    padding: 20px;
+    background: #f1f2ec;
+    border-left: 3px solid #a38d58;
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 14px;
+    line-height: 1.8;
+    color: #526056;
+}
+
+.footer {
+    margin-top: 40px;
+    font-size: 9px;
+    letter-spacing: 3px;
+    color: #9b9f96;
+    text-align: right;
+}
+
+@media(max-width:650px) {
+    .cv {
+        grid-template-columns: 1fr;
+    }
+
+    .sidebar {
+        padding: 30px;
+    }
+
+    .photo-frame {
+        max-width: 260px;
+        margin: 0 auto 30px;
+    }
+
+    .main {
+        padding: 35px 27px;
+    }
+
+    .header h1 {
+        font-size: 36px;
+    }
+}
+
+@media print {
+    body {
+        padding: 0;
+        background: white;
+    }
+
+    .cv {
+        box-shadow: none;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="cv">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="photo-frame">
+            <!-- GANTI LINK FOTO DI BAGIAN SRC -->
+            <img src="LINK-FOTO-KAMU-DI-SINI"
+                 alt="Foto Viyu"
+                 onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+
+            <div class="photo-placeholder" style="display:none;">
+                INSERT YOUR PHOTO
+            </div>
+        </div>
+
+        <div class="side-section">
+            <h3>Personal Details</h3>
+            <p>
+                <strong>Age</strong><br>
+                18 Years Old
+                <br><br>
+
+                <strong>Location</strong><br>
+                Bandung, Indonesia
+            </p>
+        </div>
+
+        <div class="side-section">
+            <h3>Core Skills</h3>
+            <ul>
+                <li>Football & Futsal</li>
+                <li>Teamwork & Collaboration</li>
+                <li>Physical Endurance</li>
+                <li>Discipline & Commitment</li>
+                <li>Strategic Thinking</li>
+                <li>Team Leadership</li>
+            </ul>
+        </div>
+
+        <div class="side-section">
+            <h3>Professional Interests</h3>
+            <ul>
+                <li>Professional Athlete</li>
+                <li>Football Industry</li>
+                <li>Sports Development</li>
+                <li>Sports Coaching</li>
+            </ul>
+        </div>
+
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main">
+
+        <header class="header">
+            <div class="small-title">CURRICULUM VITAE</div>
+
+            <h1>
+                Viyu Arip
+                <span>Paturohman AS</span>
+            </h1>
+
+            <div class="profession">
+                FOOTBALL ENTHUSIAST | FUTSAL PLAYER
+            </div>
+        </header>
+
+        <section class="section">
+            <h2>Profile</h2>
+            <p>
+                A passionate and dedicated young sports enthusiast
+                with a strong interest in football and futsal.
+                Possesses a commitment to teamwork, discipline,
+                physical development, and continuous improvement.
+                Interested in developing professional opportunities
+                within the sports and athletic industry.
+            </p>
+        </section>
+
+        <section class="section">
+            <h2>Organizational Experience</h2>
+
+            <div class="experience">
+                <h4>High School Futsal Club</h4>
+                <div class="year">NATIONAL LEVEL</div>
+                <p>
+                    Actively involved in a high school futsal club
+                    with experience in a national-level sports
+                    environment. Developed teamwork, sportsmanship,
+                    discipline, and competitive awareness through
+                    participation in futsal activities.
+                </p>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>Professional Skills</h2>
+
+            <div class="skill">
+                <div class="skill-name">
+                    <span>Football & Futsal</span>
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-level" style="width:90%"></div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <div class="skill-name">
+                    <span>Teamwork</span>
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-level" style="width:88%"></div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <div class="skill-name">
+                    <span>Discipline & Commitment</span>
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-level" style="width:85%"></div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <div class="skill-name">
+                    <span>Sportsmanship</span>
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-level" style="width:85%"></div>
+                </div>
+            </div>
+
+        </section>
+
+        <section class="section">
+            <h2>Career Direction</h2>
+            <p>
+                Aspiring to pursue opportunities in professional
+                sports, athletic performance, football development,
+                and sports-related industries. Open to developing
+                skills in coaching, team management, and sports
+                collaboration.
+            </p>
+        </section>
+
+        <div class="quote">
+            "Success in sports is built through discipline,
+            teamwork, and the determination to keep improving."
+        </div>
+
+        <div class="footer">
+            PERSONAL PROFILE — 2026
+        </div>
+
+    </main>
+
+</div>
+
+</body>
+</html>
